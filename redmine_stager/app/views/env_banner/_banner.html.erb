@@ -1,7 +1,0 @@
-<% s = Setting.plugin_redmine_stager %>
-<% if s && (s['enabled'] == true || s['enabled'] == '1') %>
-  <div id="env-banner" style="background-color:<%= s['banner_color'] %>; color:<%= s['text_color'] %>">
-    <span class="env-banner__text"><%= s['banner_text'] %></span>
-  </div>
-<% end %>
-
