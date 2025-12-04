@@ -1,10 +1,10 @@
 require 'redmine'
 
 Rails.application.config.to_prepare do
-  require_dependency 'redmine_env_banner/hooks'
+  require_dependency 'redmine_stager/hooks'
 end
 
-Redmine::Plugin.register :redmine_env_banner do
+Redmine::Plugin.register :redmine_stager do
   name 'Environment Banner'
   author 'Redmine Stager'
   description 'Zeigt eine konfigurierbare Leiste (DEV/STAGING) oben im Redmine UI.'

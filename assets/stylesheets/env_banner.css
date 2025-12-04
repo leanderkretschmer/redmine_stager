@@ -69,3 +69,4 @@ body.env-banner--visible {
 .env-banner-switch__checkbox:checked + .env-banner-switch__slider:before {
   transform: translateX(22px);
 }
+
